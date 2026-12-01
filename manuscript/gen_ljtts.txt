@@ -1,0 +1,10 @@
+TABLE wide: **Table 16.** Censored time-to-success analysis of the Lennard-Jones runs with L-BFGS-B descent (unsuccessful runs censored at the budget). KM: Kaplan–Meier median time to success (fraction of the budget; — if fewer than half of the runs succeed); RMST: restricted mean time to success (fraction of the budget; an unsuccessful run counts as 1); ERT: expected running time in energy-and-gradient calls; $p_{LR}$: log-rank test of BNO against the competitor, Holm-adjusted over the seven competitors. LJ_{8}–LJ_{15} are solved by almost all runs of all methods and LJ_{38} by none.
+Algorithm | LJ_{19} KM | RMST | ERT | $p_{LR}$ | LJ_{26} RMST | ERT | $p_{LR}$ | LJ_{30} RMST | ERT | $p_{LR}$
+BNO | 0.26 | 0.325 | 38.4k | — | 0.960 | 1.50M | — | 0.991 | 5.35M | —
+PSO | 0.43 | 0.480 | 63.2k | 0.25 | 0.903 | 528.5k | 0.55 | 0.999 | 5.39M | 1.00
+DE | 0.33 | 0.437 | 59.8k | 0.25 | 0.966 | 1.51M | 1.00 | 0.924 | 998.3k | 0.61
+L-SHADE | 0.40 | 0.471 | 64.3k | 0.25 | 0.939 | 1.10M | 1.00 | 0.999 | 2.70M | 1.00
+CMA-ES | 0.32 | 0.360 | 43.9k | 0.69 | 0.858 | 501.9k | 0.55 | 0.978 | 1.76M | 1.00
+GWO | 0.49 | 0.470 | 59.6k | 0.25 | 0.867 | 507.3k | 0.55 | 0.969 | 5.23M | 1.00
+GSA | — | 0.583 | 133.0k | **0.006** | 0.855 | 571.4k | 0.55 | 1.000 | — | 1.00
+BH | — | 0.912 | 779.6k | **3.1E−11** | 1.000 | — | 0.55 | 1.000 | — | 1.00

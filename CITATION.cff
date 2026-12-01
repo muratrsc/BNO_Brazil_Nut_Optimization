@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Brazil Nut Optimization (BNO): code and data"
+authors:
+  - family-names: "Ruhlusaraç"
+    given-names: "Murat"
+    affiliation: "Department of Business, Erciyes University, Kayseri, Türkiye"
+version: "1.0.0"
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/muratrsc/BNO_Brazil_Nut_Optimization"
+keywords:
+  - interacting particle systems
+  - coarse-grained entropy
+  - granular temperature
+  - homogeneous cooling
+  - Brazil nut effect
+  - global optimization
+  - metaheuristic
+  - CEC 2022
+  - CEC 2017
+  - Lennard-Jones clusters
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Ruhlusaraç"
+      given-names: "Murat"
+  title: "Entropy and Collective Dynamics in Brazil Nut Optimization: A Granular-Inspired Interacting-Particle System"
+  journal: "Submitted"
+  year: 2026

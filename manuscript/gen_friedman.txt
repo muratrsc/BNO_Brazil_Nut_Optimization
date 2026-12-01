@@ -1,0 +1,18 @@
+TABLE wide: **Table 7.** Multiple-problem comparison on CEC 2022 (12 functions, BNO as control). Rank: Friedman average rank with percentile bootstrap 95% confidence interval (functions resampled, 2000 replicates); $p_F$: Holm-adjusted Friedman post hoc test; $R^{+}/R^{-}$: rank sums of the Wilcoxon signed-rank test over the functions on the mean errors ($R^{+}$: in favour of BNO); $p_W$: its Holm-adjusted $p$-value; $\bar{A}_{12}$: mean Vargha–Delaney effect size over the functions ($>0.5$ favours BNO); L: number of functions with a large effect in favour of BNO / of the competitor ($A_{12}\ge0.71$ / $\le0.29$); +/=/−: per-function Wilcoxon rank-sum tests. Bold: significant at 0.05.
+$D$ | Algorithm | Rank [95% CI] | $p_F$ | $R^{+}/R^{-}$ | $p_W$ | $\bar{A}_{12}$ | L | +/=/−
+10 | BNO | 2.62 [2.17, 3.04] | — | — | — | — | — | —
+ | PSO | 5.50 [4.92, 6.00] | **0.004** | 77.5/0.5 | **0.005** | 0.79 | 8/0 | 9/3/0
+ | GWO | 6.08 [5.67, 6.50] | **0.00053** | 78/0 | **0.003** | 0.97 | 12/0 | 12/0/0
+ | GSA | 5.58 [4.42, 6.67] | **0.004** | 72.5/5.5 | **0.023** | 0.81 | 9/1 | 9/2/1
+ | DE | 3.21 [2.67, 3.79] | 1.00 | 56/22 | 0.59 | 0.59 | 5/2 | 5/5/2
+ | L-SHADE | 2.38 [1.92, 2.83] | 1.00 | 28.5/49.5 | 0.88 | 0.49 | 2/2 | 2/7/3
+ | CMA-ES | 2.62 [2.08, 3.17] | 1.00 | 33.5/44.5 | 0.88 | 0.56 | 3/1 | 3/8/1
+20 | BNO | 3.21 [2.62, 3.79] | — | — | — | — | — | —
+ | PSO | 5.83 [5.42, 6.33] | **0.015** | 78/0 | **0.003** | 0.89 | 11/0 | 11/1/0
+ | GWO | 6.08 [5.75, 6.42] | **0.007** | 78/0 | **0.003** | 0.96 | 12/0 | 12/0/0
+ | GSA | 5.29 [4.12, 6.42] | 0.073 | 66.5/11.5 | 0.12 | 0.78 | 8/1 | 8/3/1
+ | DE | 3.33 [2.92, 3.71] | 0.89 | 45.5/32.5 | 0.65 | 0.53 | 3/2 | 5/6/1
+ | L-SHADE | 2.38 [1.71, 3.12] | 0.69 | 19.5/58.5 | 0.28 | 0.34 | 1/5 | 1/5/6
+ | CMA-ES | 1.88 [1.42, 2.38] | 0.39 | 15.5/62.5 | 0.21 | 0.30 | 0/4 | 0/7/5
+
+NOTE: Friedman $\chi^2_F$ = 46.6555, p = 2.192e-08 ($D=10$); Friedman $\chi^2_F$ = 48.1902, p = 1.083e-08 ($D=20$). Per-function effect sizes with confidence intervals: Appendix B.

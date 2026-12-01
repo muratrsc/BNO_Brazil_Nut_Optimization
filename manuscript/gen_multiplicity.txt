@@ -1,0 +1,7 @@
+TABLE wide: **Table 104.** Per-function verdicts of BNO against each competitor (+/=/−, Wilcoxon rank-sum, $\alpha=0.05$): uncorrected, as in the results tables, and corrected by Holm's method over all comparisons of the table (72 for CEC 2022, 174 for CEC 2017). Last column: significant comparisons in the table, uncorrected, Holm and Benjamini–Hochberg (BH).
+Suite | $D$ | PSO | GWO | GSA | DE | L-SHADE | IPOP-CMA-ES | Significant (unc. / Holm / BH)
+CEC 2022 | 10 | 9/3/0 // 8/4/0 | 12/0/0 // 12/0/0 | 9/2/1 // 9/2/1 | 5/5/2 // 4/7/1 | 2/7/3 // 2/8/2 | 3/8/1 // 3/8/1 | 47 / 43 / 47
+CEC 2022 | 20 | 11/1/0 // 11/1/0 | 12/0/0 // 12/0/0 | 8/3/1 // 8/4/0 | 5/6/1 // 3/8/1 | 1/5/6 // 1/7/4 | 0/7/5 // 0/9/3 | 50 / 43 / 46
+CEC 2017 | 10 | 24/4/1 // 21/7/1 | 29/0/0 // 28/1/0 | 24/2/3 // 24/3/2 | 6/13/10 // 4/15/10 | 3/5/21 // 1/10/18 | 5/9/15 // 3/14/12 | 141 / 124 / 141
+CEC 2017 | 30 | 29/0/0 // 27/2/0 | 29/0/0 // 28/1/0 | 25/3/1 // 24/4/1 | 8/12/9 // 6/19/4 | 2/4/23 // 0/9/20 | 7/2/20 // 6/5/18 | 153 / 134 / 151
+NOTE: Each cell: uncorrected (upper) and Holm-corrected (lower) counts. Every significant verdict, corrected or not, has at least a medium effect size ($|A_{12}-0.5|\ge0.14$).

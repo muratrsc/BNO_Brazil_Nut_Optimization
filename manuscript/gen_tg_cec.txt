@@ -1,0 +1,14 @@
+TABLE narrow: **Table 110.** Cooling law of the granular temperature on CEC 2022, $D=10$, $k=0.2$, 30 runs (columns as in Table 109); F7 and F8: no collapse within the budget, no cooling window.
+F | $\tau$ | $R^{2}$ // exponential | $R^{2}$ // Haff | e-folds | $\kappa$
+F1 | 6.9 | 1.000 | 0.22 | 34 | −0.42
+F2 | 10.6 | 0.955 | 0.26 | 26 | −0.04
+F3 | 9.8 | 0.998 | 0.19 | 40 | 2.05
+F4 | 7.6 | 0.947 | 0.19 | 32 | 5.20
+F5 | 6.8 | 0.994 | 0.22 | 32 | −0.40
+F6 | 30.8 | 0.958 | 0.73 | 8 | −0.34
+F7 | – | – | – | – | –
+F8 | – | – | – | – | –
+F9 | 5.7 | 0.993 | 0.25 | 28 | 0.63
+F10 | 30.6 | 0.984 | 0.85 | 7 | −0.14
+F11 | 5.8 | 1.000 | 0.14 | 52 | −0.24
+F12 | 6.3 | 0.992 | 0.23 | 29 | 0.41

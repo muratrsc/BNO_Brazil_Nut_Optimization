@@ -1,0 +1,9 @@
+TABLE wide: **Table 14.** Lennard-Jones clusters without local search: mean energy over 30 runs and number of runs reaching $E^{*}$ ($|E-E^{*}|<10^{-4}$); budget $10^4 \cdot 3N$ evaluations. $E^{*}$: putative global minimum energy (reference value of the Cambridge Cluster Database).
+N | $E^{*}$ | BNO | PSO | DE | L-SHADE | CMA-ES | GWO | GSA
+8 | -19.821489 | -19.603 // (4) | -19.267 // (12) | -19.308 // (13) | -19.815 // (0) | -19.789 // (29) | -18.807 // (0) | -19.290 // (14)
+10 | -28.422532 | -26.629 // (1) | -25.520 // (0) | -25.448 // (4) | -28.039 // (0) | -27.663 // (8) | -25.209 // (0) | -26.911 // (2)
+13 | -44.326801 | -39.406 // (0) | -35.541 // (0) | -31.291 // (0) | -40.305 // (0) | -41.053 // (3) | -36.169 // (0) | -39.403 // (0)
+15 | -52.322627 | -46.220 // (0) | -41.843 // (0) | -28.860 // (0) | -47.979 // (0) | -50.134 // (7) | -44.059 // (0) | -47.941 // (0)
+19 | -72.659782 | -56.001 // (0) | -54.594 // (0) | -23.641 // (0) | -63.819 // (0) | -68.549 // (0) | -58.988 // (0) | -66.196 // (0)
+
+NOTE: Success rates over the five sizes compared with BNO (5 successes) by the Cochran–Mantel–Haenszel test, Holm-adjusted: significantly higher for DE (17 successes, p = 0.039), CMA-ES (47 successes, p = 2.7E−12), GSA (16 successes, p = 0.047); no other difference is significant.

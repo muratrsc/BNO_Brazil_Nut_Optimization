@@ -1,0 +1,8 @@
+TABLE narrow: **Table 8.** Mean wall-clock time per run (s) on CEC 2022, all 360 runs per algorithm and dimension, measured inside each run's process while four runs were executed concurrently on a four-core Intel Core i5-7500 (Python 3.13, NumPy; Section 3.3). Last rows: control measurement in a single process with single-threaded linear algebra (run 0; $D=10$: all functions, $D=20$: F1, F4, F7, F12) and ratio to BNO.
+Measurement | D | BNO | PSO | GWO | GSA | DE | L-SHADE | CMA-ES
+Main experiment | 10 | 1.0 | 1.1 | 1.3 | 1.7 | 5.4 | 7.2 | 14.5
+Main experiment | 20 | 5.6 | 6.0 | 7.5 | 9.4 | 26.9 | 32.4 | 81.2
+Single core | 10 | 1.3 | 1.4 | 1.5 | 1.9 | 6.1 | 7.5 | 16.7
+Ratio to BNO | 10 | 1.0 | 1.0 | 1.1 | 1.5 | 4.6 | 5.7 | 12.7
+Single core | 20 | 5.6 | 6.1 | 7.5 | 9.4 | 25.7 | 31.1 | 77.8
+Ratio to BNO | 20 | 1.0 | 1.1 | 1.3 | 1.7 | 4.6 | 5.6 | 14.0

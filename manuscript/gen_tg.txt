@@ -1,0 +1,16 @@
+TABLE wide: **Table 109.** Test of the cooling law, Equation (27): granular temperature recorded after every iteration, 30 runs, budget $10^{4}D$ evaluations, minimiser shifted randomly in $[-100,100]^{D}$. $\tau$: e-folding time of the median $T_g$ in iterations (fit after a transient of 10% of the window); $R^{2}$: coefficient of determination of the exponential law and of the best Haff law $T_g=T_0/(1+t/t_H)^{2}$; e-folds: decrease of the median $\ln T_g$ over the window; $\kappa$: median excess kurtosis of the marginals of the scaled survivors. $R^{2}$, e-folds and $\kappa$ for $k=0$.
+Setting | $\tau$ // $k=0$ / 0.2 | $R^{2}$ // exponential | $R^{2}$ // Haff | e-folds | $\kappa$
+Sphere, $D=5$ | 2.82 / 3.47 | 1.0000 | 0.23 | 32 | −0.44
+Sphere, $D=10$ | 4.22 / 5.77 | 0.9999 | 0.15 | 49 | −0.24
+Sphere, $D=20$ | 5.81 / 8.06 | 0.9999 | 0.15 | 51 | 0.05
+Sphere, $D=40$ | 13.94 / 13.73 | 0.9979 | 0.15 | 49 | 0.96
+Ellipsoid, $D=5$ | 3.31 / 4.17 | 0.9999 | 0.28 | 26 | −0.70
+Ellipsoid, $D=10$ | 5.18 / 7.20 | 0.9999 | 0.19 | 39 | −0.34
+Ellipsoid, $D=20$ | 21.59 / 14.35 | 0.9880 | 0.54 | 13 | 0.63
+Ellipsoid, $D=40$ | 9.85 / 13.73 | 0.9791 | 0.92 | 6 | 0.50
+Sphere, $D=10$, $N=60$ | 4.04 / 5.56 | 0.9999 | 0.15 | 51 | −0.24
+Sphere, $D=10$, $N=240$ | 4.25 / 5.85 | 0.9999 | 0.34 | 21 | −0.21
+Sphere, $D=10$, domain $[−1,1]^{D}$ | 4.22 / 5.78 | 0.9999 | 0.15 | 49 | −0.24
+Sphere, $D=10$, no intruder step | 4.30 / 5.77 | 1.0000 | 0.15 | 49 | −0.26
+Sphere, $D=10$, no segregation drift | 13.65 / 13.78 | 0.9999 | 0.45 | 15 | 5.39
+Sphere, $D=10$, no convection | 5.42 / 7.70 | 0.9999 | 0.15 | 50 | −0.27

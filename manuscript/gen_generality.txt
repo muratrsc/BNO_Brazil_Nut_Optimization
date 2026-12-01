@@ -1,0 +1,10 @@
+TABLE wide: **Table 107.** The mixture model of Equation (20), unchanged, applied to four population algorithms (CEC 2022, $D=10$, $N=120$, all twelve functions, 30 runs, 3000 records per function; $k=0.2$: the 24 worst members are replaced by uniform points after every generation). MAE: mean absolute error between measured and predicted $H$ for $B=25$, 50 and 100; $r$: Pearson correlation ($B=50$); Below: share of the large errors ($>0.02$) in which the measured entropy is below the prediction. Active records (predicted $H$ above the collapsed level): median excess kurtosis $\kappa$ of the survivors' marginals, share of records with $-1<\kappa<1$ and MAE in these records, and Spearman correlation between the error and $\kappa$.
+Algorithm | $k$ | MAE // $B=25$ / 50 / 100 | $r$ | Below // (%) | Median // $\kappa$ | $-1<\kappa<1$ // (%) | MAE // $-1<\kappa<1$ | $\rho_s$ // (error, $\kappa$)
+BNO | 0 | 0.006 / 0.006 / 0.006 | 0.998 | 71 | 0.40 | 65 | 0.014 | −0.61
+BNO | 0.2 | 0.013 / 0.013 / 0.013 | 0.989 | 88 | 0.28 | 64 | 0.015 | −0.68
+DE/rand/1/bin | 0 | 0.007 / 0.008 / 0.009 | 0.997 | 81 | −0.30 | 94 | 0.015 | −0.06
+DE/rand/1/bin | 0.2 | 0.009 / 0.010 / 0.009 | 0.996 | 85 | −0.34 | 92 | 0.013 | −0.16
+PSO | 0 | 0.042 / 0.057 / 0.070 | 0.971 | 98 | 2.83 | 27 | 0.019 | −0.85
+PSO | 0.2 | 0.056 / 0.070 / 0.080 | 0.915 | 98 | 5.60 | 16 | 0.016 | −0.80
+Real-coded GA | 0 | 0.038 / 0.044 / 0.048 | 0.976 | 98 | 2.36 | 18 | 0.023 | −0.64
+Real-coded GA | 0.2 | 0.024 / 0.027 / 0.029 | 0.982 | 97 | 1.59 | 30 | 0.013 | −0.71

@@ -1,0 +1,18 @@
+TABLE wide: **Table 9.** Multiple-problem comparison on CEC 2017 (29 functions, BNO as control). Rank: Friedman average rank with percentile bootstrap 95% confidence interval (functions resampled, 2000 replicates); $p_F$: Holm-adjusted Friedman post hoc test; $R^{+}/R^{-}$: rank sums of the Wilcoxon signed-rank test over the functions on the mean errors ($R^{+}$: in favour of BNO); $p_W$: its Holm-adjusted $p$-value; $\bar{A}_{12}$: mean Vargha–Delaney effect size over the functions ($>0.5$ favours BNO); L: number of functions with a large effect in favour of BNO / of the competitor ($A_{12}\ge0.71$ / $\le0.29$); +/=/−: per-function Wilcoxon rank-sum tests. Bold: significant at 0.05.
+$D$ | Algorithm | Rank [95% CI] | $p_F$ | $R^{+}/R^{-}$ | $p_W$ | $\bar{A}_{12}$ | L | +/=/−
+10 | BNO | 2.60 [2.17, 3.03] | — | — | — | — | — | —
+ | PSO | 4.98 [4.60, 5.38] | **0.00011** | 417.5/17.5 | **6.1E−5** | 0.84 | 23/1 | 24/4/1
+ | GWO | 6.17 [5.93, 6.38] | **1.9E−9** | 435/0 | **2.2E−8** | 0.97 | 29/0 | 29/0/0
+ | GSA | 6.12 [5.59, 6.59] | **2.8E−9** | 432.5/2.5 | **1.7E−5** | 0.88 | 24/3 | 24/2/3
+ | DE | 3.26 [2.81, 3.72] | 0.74 | 286.5/148.5 | 0.36 | 0.42 | 6/10 | 6/13/10
+ | L-SHADE | 2.14 [1.78, 2.53] | 0.82 | 209.5/225.5 | 0.86 | 0.24 | 2/20 | 3/5/21
+ | CMA-ES | 2.72 [2.24, 3.19] | 0.83 | 289.5/145.5 | 0.36 | 0.36 | 3/14 | 5/9/15
+30 | BNO | 2.90 [2.48, 3.31] | — | — | — | — | — | —
+ | PSO | 5.66 [5.34, 5.93] | **4.6E−6** | 435/0 | **2.2E−8** | 0.95 | 27/0 | 29/0/0
+ | GWO | 6.17 [5.90, 6.45] | **4.6E−8** | 435/0 | **2.2E−8** | 0.97 | 28/0 | 29/0/0
+ | GSA | 5.83 [5.38, 6.21] | **1.2E−6** | 419/16 | **2.5E−6** | 0.90 | 24/1 | 25/3/1
+ | DE | 3.72 [3.38, 4.14] | 0.27 | 304/131 | 0.12 | 0.50 | 7/4 | 8/12/9
+ | L-SHADE | 1.67 [1.45, 1.91] | 0.093 | 31/404 | **2.7E−5** | 0.18 | 1/21 | 2/4/23
+ | CMA-ES | 2.05 [1.66, 2.47] | 0.27 | 130/305 | 0.12 | 0.31 | 6/18 | 7/2/20
+
+NOTE: Friedman $\chi^2_F$ = 115.0077, p = 1.819e-22 ($D=10$); Friedman $\chi^2_F$ = 132.6477, p = 3.559e-26 ($D=30$). Per-function effect sizes with confidence intervals: Appendix B; per-function errors: Appendix A.

@@ -1,0 +1,8 @@
+# BNO total successes 5 of 150
+competitor,total_successes,cmh_chi2,p,p_holm,mh_odds_ratio_BNO_vs_comp
+PSO,12,2.7837,0.09523,0.2034,0.3269
+GWO,0,3.3357,0.06779,0.2034,inf
+GSA,16,6.3646,0.01164,0.04657,0.218
+DE,17,7.0964,0.007724,0.03862,0.207
+L-SHADE,0,3.3357,0.06779,0.2034,inf
+CMA-ES,47,52.4202,4.481e-13,2.689e-12,0.02022
