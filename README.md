@@ -1,5 +1,7 @@
 # Brazil Nut Optimization (BNO)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715472.svg)](https://doi.org/10.5281/zenodo.24715472)
+
 Source code, raw results and analysis scripts for the paper
 
 > M. Ruhlusaraç, *Entropy and Collective Dynamics in Brazil Nut Optimization: A Granular-Inspired
@@ -192,7 +194,8 @@ The parameters above are the setting used in all experiments of the paper (`BNO_
 ## Citation
 
 If you use this code, please cite the paper (see `CITATION.cff`; the reference will be updated on
-publication).
+publication) and the archived code and data: M. Ruhlusaraç, *Brazil Nut Optimization (BNO): code and
+data*, Zenodo, 2026, https://doi.org/10.5281/zenodo.24715472.
 
 ## Licence
 

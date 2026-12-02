@@ -5,8 +5,16 @@ authors:
   - family-names: "Ruhlusaraç"
     given-names: "Murat"
     affiliation: "Department of Business, Erciyes University, Kayseri, Türkiye"
-version: "1.0.0"
-date-released: "2026-11-27"
+version: "optimization"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24715472"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24715472"
+    description: "Archived release on Zenodo (this version)"
+  - type: doi
+    value: "10.5281/zenodo.24715471"
+    description: "Zenodo concept DOI (all versions)"
 license: MIT
 repository-code: "https://github.com/muratrsc/BNO_Brazil_Nut_Optimization"
 keywords:
