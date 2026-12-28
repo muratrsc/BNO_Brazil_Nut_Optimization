@@ -1,7 +1,7 @@
 """
-Generality test of the entropy model of Section 5 on population algorithms other than BNO.
+Generality test of the entropy model of Section 3.2 on population algorithms other than BNO.
 
-The mixture model (Eq. 20) predicts the coordinate-wise plug-in histogram entropy of a population of N
+The mixture model (Eq. 9) predicts the coordinate-wise plug-in histogram entropy of a population of N
 points from the per-coordinate standard deviations of its non-renewed members and the number E of
 uniformly renewed members. Nothing in it refers to BNO. Here it is applied, unchanged (same lookup
 tables, same N = 120, same estimators), to three algorithms with different update mechanisms:

@@ -8,7 +8,7 @@ evaluation-budget counter (`Budget`). Parameters follow the original papers:
     CMA-ES   Hansen (pycma), IPOP restarts (Auger & Hansen 2005), sigma0 = 0.3 (U - L)
     GWO      Mirjalili et al. (2014): a 2 -> 0, N = 50
     GSA      Rashedi et al. (2009): G0 = 100, alpha = 20, Kbest 100% -> 2%, N = 50
-    BNO      this work (../bno.py), parameters of Table 2 (D = 10 set)
+    BNO      this work (../bno.py), parameters of Table S8 (D = 10 set)
 """
 from __future__ import annotations
 import os

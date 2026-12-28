@@ -1,26 +1,29 @@
 # Brazil Nut Optimization (BNO)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715472.svg)](https://doi.org/10.5281/zenodo.24715472)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715471.svg)](https://doi.org/10.5281/zenodo.24715471)
 
 Source code, raw results and analysis scripts for the paper
 
-> M. Ruhlusaraç, *Entropy and Collective Dynamics in Brazil Nut Optimization: A Granular-Inspired
-> Interacting-Particle System* (submitted).
+> M. Ruhlusaraç, *Coarse-Grained Entropy of Rank-Based Population Dynamics: A Parameter-Free Model
+> and Its Limits* (submitted).
 
-BNO is a population-based metaheuristic for bound-constrained continuous optimisation. Its operators
-come from granular segregation in a vertically shaken bed:
+The paper asks which value the Shannon entropy of a finite population should take. A mixture of
+Gaussian survivors and uniform members, passed through the plug-in estimator with its finite-sample
+bias, predicts the coordinate-wise entropy from the marginal spreads alone, without fitted
+parameters. The model is tested on four population algorithms: Brazil Nut Optimization (BNO),
+differential evolution, particle swarm optimization and a real-coded genetic algorithm. For BNO, a
+dilation symmetry also gives the rate at which the population contracts and its entropy falls.
 
-- percolation along a fabric tensor (the sample covariance of the surface layer)
+BNO, the main test system, is a population-based metaheuristic for bound-constrained continuous
+optimisation. The names of its operators come from granular segregation in a vertically shaken bed:
+
+- percolation along a fabric tensor (the sample covariance of the best members)
 - a ratchet
 - an effective mass
 - a segregation drift
 - convection
 - an intruder step
-- renewal
-
-The paper analyses the population as a rank-based interacting particle system: a parameter-free model
-of its coarse-grained entropy (also tested on DE, PSO and a real-coded GA), and an equation of motion
-for its granular temperature (exponential homogeneous cooling, in contrast with Haff's law).
+- renewal of the worst members
 
 This repository contains everything needed to reproduce every table and figure of the paper:
 
@@ -65,6 +68,8 @@ cec2022/
   entropy_analysis3.py      information-theoretic analysis, all functions: histogram entropies (B = 25, 50, 100),
                             Miller-Madow correction, mixture-model prediction, kNN entropy, Gaussian entropy,
                             total correlation, cluster counts           -> results/entropy3_*
+  negentropy_check.py       direct test of Proposition 1: model error against the negentropy of the survivors
+                                                                              -> results/negentropy_check.csv
   entropy_figures3.py       figure of the information-theoretic analysis      -> results/entropy3_D10.png
   timing_check.py           run times in a single process with single-threaded BLAS -> results/timing_check.csv
   entropy_generality.py     the entropy model applied unchanged to BNO, DE, PSO and a real-coded GA, with and
@@ -111,6 +116,7 @@ python cec2022/ablation.py --summary
 python cec2022/component_study.py --summary
 python cec2022/entropy_analysis3.py --summary
 python cec2022/entropy_figures3.py
+python cec2022/negentropy_check.py
 python cec2022/entropy_generality.py --summary
 python cec2022/entropy_generality_fig.py
 python cec2022/tg_dynamics.py --summary
@@ -123,6 +129,42 @@ python lennard_jones/lj_figures.py
 ```
 
 `reproduce.sh` runs these commands in order.
+
+### Where each table and figure comes from
+
+The files `gen_*.txt` are in `manuscript/` and are all written by `gen_tables.py` from the output of the
+scripts in the last column. Table, equation and section numbers inside these files (e.g. "Table 107" or
+"Eq. (21)") are internal labels that are renumbered when the paper is typeset; the first column gives
+the final numbers. S, A and B refer to the Supplementary Materials.
+
+| In the paper | File | Data from |
+|---|---|---|
+| Table 2 | `gen_entropy_k.txt` | `entropy_analysis2.py` |
+| Table 3 | `gen_generality.txt` | `entropy_generality.py` |
+| Section 4.3, negentropy test | `cec2022/results/negentropy_check.csv` | `negentropy_check.py` |
+| Figure 1 | `cec2022/results/entropy3_D10.png` | `entropy_figures3.py` |
+| Figure 2 | `cec2022/results/generality_D10.png` | `entropy_generality_fig.py` |
+| Figure 3 | `cec2022/results/tg_D10.png` | `tg_figure.py` |
+| Table S2 | `gen_entropy_model.txt` | `entropy_analysis3.py` |
+| Table S3 | `gen_generality_fun.txt` | `entropy_generality.py` |
+| Table S4 | `gen_segregation.txt` | `entropy_analysis2.py` |
+| Tables S5, S6 | `gen_tg.txt`, `gen_tg_cec.txt` | `tg_dynamics.py` |
+| Table S9, Figure S4 | printed / `results/bno_convergence.png` | `bno.py` |
+| Tables S10–S12 | `gen_cec10.txt`, `gen_cec20.txt`, `gen_friedman.txt` | `run_cec.py`, `stats_cec.py`, `stats_extra.py` |
+| Table S13 | `gen_multiplicity.txt` | `multiplicity.py` |
+| Table S14 | `gen_runtime.txt` | `run_cec.py`, `timing_check.py` |
+| Table S15 | `gen_cec17.txt` | `run_cec17.py`, `stats_cec.py`, `stats_extra.py` |
+| Table S16 | `gen_ablation.txt` | `ablation.py` |
+| Table S17 | `gen_component.txt` | `component_study.py` |
+| Table S18 | `gen_sensitivity.txt` | `sensitivity.py` |
+| Tables S19–S21 | `gen_ljraw.txt`, `gen_ljhyb.txt`, `gen_ljtts.txt` | `run_lj.py`, `run_lj_hybrid.py`, `lj_analysis.py` |
+| Figure S1 | `manuscript/fig_flowchart.png` | `make_figures.py` |
+| Figure S2 | `cec2022/results/entropy_k_D10.png` | `entropy_analysis2.py` |
+| Figure S3 | `cec2022/results/segregation_D10.png` | `entropy_analysis2.py` |
+| Figures S5, S6 | `cec2022/results/convergence_D10.png`, `convergence_D20.png` | `stats_cec.py` |
+| Figures S7–S10 | `manuscript/fig_lj_*.png` | `make_figures.py`, `lj_figures.py` |
+| Tables A.1, A.2 | `gen_cec17_10.txt`, `gen_cec17_30.txt` | `run_cec17.py`, `stats_cec.py` |
+| Tables B.1–B.4 | `gen_a12_1.txt` … `gen_a12_4.txt` | `stats_extra.py` |
 
 ### Rerunning the experiments
 
@@ -180,7 +222,7 @@ The parameters above are the setting used in all experiments of the paper (`BNO_
 - **cec2017/cec17/**: from [cec2017-py](https://github.com/tilleyd/cec2017-py) by D. Tilley,
   MIT licence (`cec2017/cec17/LICENSE-cec2017-py.txt`). The data loader in `transforms.py` was
   replaced by one that reads the official input files. Nine departures from the official C code
-  were corrected; they are listed in the paper (Section 3.1).
+  were corrected; they are listed in the Supplementary Materials (Section S4.1).
 - **cec2017/official/input_data** and **cec2022/CEC2022/C-Code/input_data**: the input data
   (shift vectors, rotation matrices and shuffle permutations) distributed with the official
   competition code of the IEEE CEC 2017 and CEC 2022 single-objective bound-constrained
@@ -195,7 +237,7 @@ The parameters above are the setting used in all experiments of the paper (`BNO_
 
 If you use this code, please cite the paper (see `CITATION.cff`; the reference will be updated on
 publication) and the archived code and data: M. Ruhlusaraç, *Brazil Nut Optimization (BNO): code and
-data*, Zenodo, 2026, https://doi.org/10.5281/zenodo.24715472.
+data*, Zenodo, 2026, https://doi.org/10.5281/zenodo.24715471 (all versions).
 
 ## Licence
 

@@ -1,38 +1,42 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software or the data, please cite the archive and the paper."
 title: "Brazil Nut Optimization (BNO): code and data"
+type: software
 authors:
   - family-names: "Ruhlusaraç"
     given-names: "Murat"
     affiliation: "Department of Business, Erciyes University, Kayseri, Türkiye"
-version: "optimization"
-date-released: "2026-12-01"
-doi: "10.5281/zenodo.24715472"
+version: "1.1.0"
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.24715471"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24715472"
-    description: "Archived release on Zenodo (this version)"
-  - type: doi
     value: "10.5281/zenodo.24715471"
-    description: "Zenodo concept DOI (all versions)"
+    description: "Zenodo concept DOI (all versions; resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.24715472"
+    description: "First archived release (tag optimization)"
 license: MIT
 repository-code: "https://github.com/muratrsc/BNO_Brazil_Nut_Optimization"
 keywords:
+  - Shannon entropy
+  - plug-in estimator
+  - finite-sample bias
+  - negentropy
+  - total correlation
+  - population dynamics
   - interacting particle systems
-  - coarse-grained entropy
-  - granular temperature
-  - homogeneous cooling
-  - Brazil nut effect
-  - global optimization
-  - metaheuristic
+  - population-based optimization
+  - Brazil Nut Optimization
   - CEC 2022
   - CEC 2017
   - Lennard-Jones clusters
 preferred-citation:
   type: article
+  status: submitted
   authors:
     - family-names: "Ruhlusaraç"
       given-names: "Murat"
-  title: "Entropy and Collective Dynamics in Brazil Nut Optimization: A Granular-Inspired Interacting-Particle System"
-  journal: "Submitted"
+      affiliation: "Department of Business, Erciyes University, Kayseri, Türkiye"
+  title: "Coarse-Grained Entropy of Rank-Based Population Dynamics: A Parameter-Free Model and Its Limits"
   year: 2026

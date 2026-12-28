@@ -1,5 +1,5 @@
 """
-Equation of motion of the granular temperature T_g = tr(Sigma) / [D (U - L)^2] of the surface layer (Section 5.7).
+Equation of motion of the granular temperature T_g = tr(Sigma) / [D (U - L)^2] of the surface layer (Section 5).
 
 Proposition 4 of the paper: on an objective that is positively homogeneous about its minimiser, the BNO dynamics
 commutes with dilations about the minimiser (exactly with the intruder step switched off, and as long as the

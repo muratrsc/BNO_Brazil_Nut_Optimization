@@ -1,6 +1,6 @@
-"""Parameter-free test of the coarse-grained entropy model of Section 2.11.
+"""Parameter-free test of the coarse-grained entropy model of Section 3.2.
 Model population (normalised domain [0,1]^D): N-E survivors ~ N(x0, sigma^2 I) (clipped), E grains uniform.
-For each sigma the expected diversity Div (Eq. 15) and coordinate-wise entropy H (Eq. 13) are obtained by Monte
+For each sigma the expected diversity Div and coordinate-wise entropy H (Eq. 3) are obtained by Monte
 Carlo; the curve H(Div) is then compared with the measured (Div, H) pairs of the runs of entropy_analysis2.py."""
 import numpy as np, os
 HERE = os.path.dirname(os.path.abspath(__file__))

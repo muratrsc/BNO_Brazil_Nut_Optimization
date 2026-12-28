@@ -3,11 +3,11 @@ Information-theoretic analysis of the BNO population (CEC 2022, D = 10, all twel
 renewal ratio k = 0.2 (default) and k = 0; seeds as in entropy_analysis2.py).
 
 Recorded after every iteration (after renewal), on the normalised domain [0, 1]^D:
-  H_B      plug-in coordinate-wise histogram entropy, B in {25, 50, 100}, normalised by ln B (Eq. 13)
+  H_B      plug-in coordinate-wise histogram entropy, B in {25, 50, 100}, normalised by ln B (Eq. 3)
   HMM_B    the same with the Miller-Madow correction (K - 1)/(2N) per coordinate (K occupied bins)
-  Hj_B     joint histogram entropy on the B^D grid, normalised by ln N (Eq. 14)
+  Hj_B     joint histogram entropy on the B^D grid, normalised by ln N (Eq. 4)
   Hp_B     prediction of H_B from the per-coordinate standard deviations of the surviving grains (no fitted
-           parameter): survivors ~ N(c, sigma_j^2) clipped, renewed grains uniform (mixture model of Section 5)
+           parameter): survivors ~ N(c, sigma_j^2) clipped, renewed grains uniform (mixture model of Section 3.2)
   hKL      Kozachenko-Leonenko k-nearest-neighbour differential entropy per coordinate (k = 4), all grains
   hKLs     the same for the surviving grains
   hG       Gaussian differential entropy per coordinate of the survivors, 0.5 ln det(2 pi e S_lambda) / D,
@@ -16,7 +16,7 @@ Recorded after every iteration (after renewal), on the normalised domain [0, 1]^
   TCk      total correlation from kNN estimates, sum_j h_j - h_joint (1-D and D-dim KL estimators), nats
   Jm       mean marginal negentropy of the survivors, mean_j [0.5 ln(2 pi e s_j^2) - h_j] (non-Gaussianity), nats
   ncl      number of single-linkage clusters of the survivors at distance 0.01 sqrt(D) (multimodality)
-  div      diversity (Eq. 15)
+  div      distance-based diversity
 
     python entropy_analysis3.py            # runs -> results/entropy3_runs.npz (resumable per task file)
     python entropy_analysis3.py --summary  # results/entropy3_theory.csv, entropy3_summary.csv

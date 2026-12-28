@@ -192,7 +192,7 @@ class BNO:
             inv_m = (1.0 / m_i)[:, None]
 
             # ---- Step 6: Fitness-based Segregation (mass-scaled) --------
-            # Eq. (6): step coefficient eta*d_i/m_i -> 0 at the surface, eta at the deepest layer
+            # Eq. (S8): step coefficient eta*d_i/m_i -> 0 at the surface, eta at the deepest layer
             # (eta = 0 switches the drift off; then X is unchanged and is not re-evaluated)
             if self.eta > 0:
                 X = self._clip(X + inv_m * self.eta * d_i[:, None] * (x_best - X))
@@ -295,7 +295,7 @@ benchmarks = {
     "Rosenbrock": dict(func=rosenbrock, lb=-2.048, ub=2.048),
 }
 
-# Experimental protocol (Table 2 of the paper)
+# Experimental protocol (Table S8 of the paper)
 NFE_PER_DIM = 10_000  # evaluation budget = NFE_PER_DIM * D (CEC convention)
 N_RUNS = 30           # independent runs per configuration, seeds 0..N_RUNS-1
 PLOT_FLOOR = 1e-30    # values below this are drawn at the floor on log axes (e.g. exact zeros)

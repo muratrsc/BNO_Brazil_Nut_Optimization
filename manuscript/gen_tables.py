@@ -134,7 +134,7 @@ def entropy_k():
         pl = d[key][:, m].mean(axis=1)
         q1, med, q3 = np.percentile(pl, [25, 50, 75])
         return f"{med:.4f}" + (f" // ({q1:.3f}–{q3:.3f})" if q3 - q1 > 1e-3 else "")
-    out = [r"$k$ | $E$ | $H_{\sup}$ | $\mathbb{E}[H]$ (16) | $H$, F1 | $H$, F12 | $H_{\mathrm{joint}}$ (17) | $H_{\mathrm{joint}}$, F1 | $H_{\mathrm{joint}}$, F12 | F12 runs"]
+    out = [r"$k$ | $E$ | $H_{\sup}$ | $\mathbb{E}[H]$ // Eq. (21) | $H$, F1 | $H$, F12 | $H_{\mathrm{joint}}$ // Eq. (22) | $H_{\mathrm{joint}}$, F1 | $H_{\mathrm{joint}}$, F12 | F12 runs"]
     for r in rows:
         k = float(r["k"]); t = f"F{{}}_k{k:.2f}_"
         out.append(f"{k:.2f} | {r['E']} | {float(r['sup_H']):.4f} | {float(r['E[H]']):.4f} | {cell(t.format(1)+'H')} | "
