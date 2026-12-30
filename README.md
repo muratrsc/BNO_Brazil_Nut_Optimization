@@ -77,6 +77,13 @@ cec2022/
   entropy_generality_fig.py figure of the generality test                  -> results/generality_D10.png
   tg_dynamics.py            granular temperature after every iteration: sphere, rotated ellipsoid, operator
                             variants and CEC 2022 (equation of motion, Proposition 4) -> results/tg_*
+  tg_symmetry.py            Proposition 4 for DE, GA and PSO: dilation symmetry and decay law -> results/tg_symmetry.csv,
+                            tg_decay_other.csv
+  negentropy_decomposition.py  error of the entropy model split into negentropy at bin resolution, lost resolution
+                            and estimator bias -> results/negentropy_decomposition*.csv
+  dimension_check.py        coincidence threshold and entropy model for D = 10-50, N = 60-240
+                            -> results/joint_threshold.csv, dimension_check.csv
+  residual_rule.py          reliability of the residual H - H_pred as a warning signal -> results/residual_rule.csv
   tg_figure.py              figure of the cooling law                        -> results/tg_D10.png
   component_study.py        factorial study of percolation x convection and two variants, D = 10, 20
                                                                               -> results/component_*
@@ -148,7 +155,10 @@ the final numbers. S, A and B refer to the Supplementary Materials.
 | Table S2 | `gen_entropy_model.txt` | `entropy_analysis3.py` |
 | Table S3 | `gen_generality_fun.txt` | `entropy_generality.py` |
 | Table S4 | `gen_segregation.txt` | `entropy_analysis2.py` |
-| Tables S5, S6 | `gen_tg.txt`, `gen_tg_cec.txt` | `tg_dynamics.py` |
+| Table 4 | `negentropy_decomposition_bins.csv` | `negentropy_decomposition.py` |
+| Table 5 | `dimension_check.csv` | `dimension_check.py` |
+| Table 6 (limits) | `residual_rule.csv` | `residual_rule.py` |
+| Tables S5, S6 | `gen_tg.txt`, `gen_tg_cec.txt` | `tg_dynamics.py`; last six rows of Table S5: `tg_symmetry.py` |
 | Table S9, Figure S4 | printed / `results/bno_convergence.png` | `bno.py` |
 | Tables S10–S12 | `gen_cec10.txt`, `gen_cec20.txt`, `gen_friedman.txt` | `run_cec.py`, `stats_cec.py`, `stats_extra.py` |
 | Table S13 | `gen_multiplicity.txt` | `multiplicity.py` |
@@ -184,6 +194,9 @@ parallel processes (default 4).
 | `python cec2022/component_study.py` | component study (2880 runs) | ≈ 1 h |
 | `python cec2022/entropy_generality.py` | entropy model on BNO, DE, PSO and GA (2880 runs) | ≈ 17 min |
 | `python cec2022/tg_dynamics.py` | cooling law of the granular temperature (1350 runs) | ≈ 8 min |
+| `python cec2022/negentropy_decomposition.py runs`, then `summary` | decomposition of the model error (480 runs) | ≈ 6 min |
+| `python cec2022/dimension_check.py threshold`, `runs`, `summary` | dimension and population size (1280 runs) | ≈ 20 min |
+| `python cec2022/tg_symmetry.py` | dilation symmetry and decay law of the four algorithms (Section S3.4) | ≈ 3 min |
 | `python cec2017/run_cec17.py --dims 10` | CEC 2017, D = 10 | ≈ 1 h |
 | `python cec2017/run_cec17.py --dims 30` | CEC 2017, D = 30 | ≈ 4 h |
 | `python lennard_jones/run_lj.py` | LJ, raw energies | several hours |

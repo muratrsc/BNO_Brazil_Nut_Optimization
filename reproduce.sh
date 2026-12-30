@@ -14,6 +14,9 @@ python cec2022/component_study.py --summary
 python cec2022/entropy_analysis3.py --summary
 python cec2022/entropy_figures3.py
 python cec2022/negentropy_check.py
+python cec2022/negentropy_decomposition.py summary
+python cec2022/dimension_check.py summary
+python cec2022/residual_rule.py
 python cec2022/entropy_generality.py --summary
 python cec2022/entropy_generality_fig.py
 python cec2022/tg_dynamics.py --summary

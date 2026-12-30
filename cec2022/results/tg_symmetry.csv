@@ -1,0 +1,15 @@
+algorithm,kind,D,k,dev_median,dev_max
+BNO,sphere,10,0,5.3291e-15,5.3291e-15
+BNO,sphere,10,0.2,5.3291e-15,5.3291e-15
+DE,sphere,10,0,1.7764e-15,5.3291e-15
+DE,sphere,10,0.2,0.11689,1.1884
+GA-,sphere,10,0,5.3291e-15,5.3291e-15
+GA,sphere,10,0,14.425,14.918
+PSO,sphere,10,0,4.0549,4.6393
+BNO,ellipsoid,10,0,5.3291e-15,5.3291e-15
+BNO,ellipsoid,10,0.2,1.7764e-15,5.3291e-15
+DE,ellipsoid,10,0,1.7764e-15,1.7764e-15
+DE,ellipsoid,10,0.2,0.48734,1.1321
+GA-,ellipsoid,10,0,1.7764e-15,5.3291e-15
+GA,ellipsoid,10,0,14.664,15.095
+PSO,ellipsoid,10,0,4.1895,5.7261

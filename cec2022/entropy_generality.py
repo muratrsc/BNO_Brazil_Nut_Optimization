@@ -119,7 +119,7 @@ def run_pso(budget, rec, lb, ub, rng, E, c1=2.0, c2=2.0):
         rec(X, ren)
 
 
-def run_ga(budget, rec, lb, ub, rng, E, alpha=0.5):
+def run_ga(budget, rec, lb, ub, rng, E, alpha=0.5, mutation=True):
     X = rng.uniform(lb, ub, (N, D))
     F = budget(X)
     rec(X, np.empty(0, int))
@@ -130,7 +130,7 @@ def run_ga(budget, rec, lb, ub, rng, E, alpha=0.5):
         lo, hi = np.minimum(P1, P2), np.maximum(P1, P2)
         ext = alpha * (hi - lo)
         C = rng.uniform(lo - ext, hi + ext, (2,) + P1.shape).reshape(N, D)   # BLX-alpha, two children per pair
-        mut = rng.random((N, D)) < 1.0 / D
+        mut = (rng.random((N, D)) < 1.0 / D) & mutation
         C = np.clip(C + mut * rng.standard_normal((N, D)) * 0.1 * (ub - lb) * (1 - budget.progress), lb, ub)
         elite, eF = X[np.argmin(F)].copy(), F.min()
         X = C
