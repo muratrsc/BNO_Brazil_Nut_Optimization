@@ -6,8 +6,8 @@ authors:
   - family-names: "Ruhlusaraç"
     given-names: "Murat"
     affiliation: "Department of Business, Erciyes University, Kayseri, Türkiye"
-version: "1.1.0"
-date-released: "2026-12-28"
+version: "1.2.0"
+date-released: "2026-12-30"
 doi: "10.5281/zenodo.24715471"
 identifiers:
   - type: doi
@@ -16,6 +16,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24715472"
     description: "First archived release (tag optimization)"
+  - type: doi
+    value: "10.5281/zenodo.25784513"
+    description: "Release v1.2.0, used in the paper"
 license: MIT
 repository-code: "https://github.com/muratrsc/BNO_Brazil_Nut_Optimization"
 keywords:
